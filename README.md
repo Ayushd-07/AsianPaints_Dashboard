@@ -68,7 +68,8 @@ Compares how different regions are performing.
 ### 🧴 Page 3: Product Analytics
 
 <p align="center">
-<img src="Output/3.%20Product%20Analytics.png" alt="Product Analytics Dashboard" width="100%">
+<img width="756" height="428" alt="3  Product  Analytics" src="https://github.com/user-attachments/assets/6a821762-4150-41ae-8e15-d0f8d3379820" />
+
 </p>
 
 Focuses on product performance and mix.
